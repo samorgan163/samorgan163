@@ -1,6 +1,6 @@
 # Sam Morgan
 
-I'm a software Engineer passionate in in Full-Stack development.
+I'm a software Engineer passionate in Full-Stack development.
 
 ### Achievements 
 
